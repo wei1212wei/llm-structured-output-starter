@@ -1,0 +1,23 @@
+{
+  "name": "llm-structured-output-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ LLM structured JSON extractor, strict schema validator & automatic retry-with-repair harness for OpenAI, Anthropic, and Gemini.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/structured.test.mjs",
+    "demo": "node examples/run-repair-demo.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "llm",
+    "structured-outputs",
+    "json-schema",
+    "openai",
+    "anthropic",
+    "gemini",
+    "zero-dependencies"
+  ],
+  "license": "MIT"
+}
